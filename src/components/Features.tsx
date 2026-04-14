@@ -3,91 +3,87 @@ import { features } from '../data/mockData';
 
 export const Features: React.FC = () => {
   return (
-    <section className="py-32 px-6 bg-[#f7f9fb] rounded-[4rem] mx-4">
+    <section className="py-32 px-6 bg-gradient-to-b from-white via-slate-50 to-white overflow-hidden">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-24">
-          <p className="text-[#3b82f6] font-bold text-sm tracking-widest mb-6 italic">
+          <p className="text-emerald-600 font-bold text-xs tracking-widest mb-6 uppercase bg-emerald-50 w-fit px-4 py-2 rounded-full mx-auto">
             // Our Features //
           </p>
-          <h2 className="text-4xl md:text-5xl lg:text-7xl font-black text-slate-900 tracking-tight leading-tight max-w-5xl mx-auto">
-            Streamline Your Hiring Workflow <br />
-            <span className="text-slate-400 opacity-40 italic">From Start To Finish</span>
+          <h2 className="text-4xl md:text-5xl lg:text-7xl font-black text-slate-900 tracking-tight leading-tight max-w-5xl mx-auto mb-6">
+            Streamline Your Hiring Workflow
           </h2>
+          <p className="text-[#b8e831] text-3xl md:text-4xl lg:text-5xl font-black italic">From Start To Finish</p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Card 1: Dark Emerald */}
-          <div className="bg-[#00422b] rounded-[3rem] p-10 text-white shadow-2xl shadow-emerald-900/20 flex flex-col h-[600px] overflow-hidden group">
-            <div className="mb-10">
+          <div className="bg-gradient-to-br from-emerald-700 to-emerald-800 rounded-2xl p-10 text-white shadow-2xl shadow-emerald-900/30 flex flex-col h-auto overflow-hidden group hover:shadow-3xl transition-all duration-500">
+            <div className="mb-8">
               <h3 className="text-2xl font-black mb-4">{features.items[0].title}</h3>
-              <p className="text-emerald-100/60 leading-relaxed font-medium">
+              <p className="text-emerald-100/70 leading-relaxed font-medium text-sm">
                 {features.items[0].description}
               </p>
             </div>
             <div className="mt-auto relative">
-              <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-6 border border-white/10 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500 shadow-2xl">
-                <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 rounded-xl bg-emerald-500 flex items-center justify-center">
-                    <span className="material-symbols-outlined text-white text-xl">work</span>
+              <div className="bg-white/10 backdrop-blur-xl rounded-2xl p-6 border border-white/20 transform group-hover:scale-105 transition-all duration-500 shadow-xl">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-10 h-10 rounded-lg bg-emerald-400 flex items-center justify-center flex-shrink-0">
+                    <span className="material-symbols-outlined text-white text-lg">work</span>
                   </div>
                   <div>
                     <h4 className="font-bold text-white text-sm">Senior Product Manager</h4>
-                    <p className="text-emerald-300 text-[10px] uppercase font-bold tracking-widest">Microsoft</p>
+                    <p className="text-emerald-200 text-xs uppercase font-bold tracking-widest">Microsoft</p>
                   </div>
                 </div>
                 <div className="flex gap-2">
-                  <div className="bg-white/10 px-3 py-1.5 rounded-full text-[10px] font-bold">Full-Time</div>
-                  <div className="bg-white/10 px-3 py-1.5 rounded-full text-[10px] font-bold">Unlimited</div>
+                  <div className="bg-white/15 px-3 py-1.5 rounded-full text-xs font-bold">Full-Time</div>
+                  <div className="bg-white/15 px-3 py-1.5 rounded-full text-xs font-bold">Unlimited</div>
                 </div>
               </div>
             </div>
           </div>
 
           {/* Card 2: Light Emerald */}
-          <div className="bg-[#e4f6eb] rounded-[3rem] p-10 text-slate-900 shadow-2xl shadow-emerald-100 flex flex-col h-[600px] overflow-hidden group">
-            <div className="mb-10">
+          <div className="bg-gradient-to-br from-emerald-50 to-emerald-100/50 rounded-2xl p-10 text-slate-900 shadow-lg shadow-emerald-100/50 flex flex-col h-auto overflow-hidden group hover:shadow-2xl transition-all duration-500 border border-emerald-200/50">
+            <div className="mb-8">
               <h3 className="text-2xl font-black mb-4">{features.items[1].title}</h3>
-              <p className="text-slate-400 leading-relaxed font-medium">
+              <p className="text-slate-600 leading-relaxed font-medium text-sm">
                 {features.items[1].description}
               </p>
             </div>
-            <div className="mt-auto relative">
-               <div className="space-y-4">
-                  {[1, 2, 3].map(i => (
-                    <div key={i} className={`bg-white rounded-2xl p-4 shadow-sm flex items-center gap-4 border border-slate-100 transition-all duration-300 group-hover:translate-y-[-${i*4}px]`}>
-                      <div className="w-10 h-10 rounded-full bg-slate-100"></div>
-                      <div className="flex-1">
-                        <div className="h-2 w-24 bg-slate-100 rounded-full mb-2"></div>
-                        <div className="h-1.5 w-16 bg-slate-50 rounded-full"></div>
-                      </div>
-                      <div className="text-emerald-500 font-bold text-xs">85%</div>
-                    </div>
-                  ))}
-               </div>
+            <div className="mt-auto relative space-y-3">
+              {[1, 2, 3].map(i => (
+                <div key={i} className="bg-white rounded-xl p-4 shadow-sm flex items-center gap-3 border border-emerald-100/50 hover:shadow-md transition-all group-hover:translate-x-1">
+                  <div className="w-8 h-8 rounded-full bg-emerald-200 flex-shrink-0"></div>
+                  <div className="flex-1">
+                    <div className="h-2 w-20 bg-emerald-100 rounded-full mb-2"></div>
+                    <div className="h-1.5 w-14 bg-emerald-50 rounded-full"></div>
+                  </div>
+                  <div className="text-emerald-600 font-bold text-xs">85%</div>
+                </div>
+              ))}
             </div>
           </div>
 
           {/* Card 3: Soft Cream */}
-          <div className="bg-[#fffcf0] rounded-[3rem] p-10 text-slate-900 shadow-2xl shadow-orange-50 flex flex-col h-[600px] overflow-hidden group">
-            <div className="mb-10">
+          <div className="bg-gradient-to-br from-amber-50 to-orange-50/50 rounded-2xl p-10 text-slate-900 shadow-lg shadow-orange-100/30 flex flex-col h-auto overflow-hidden group hover:shadow-2xl transition-all duration-500 border border-orange-100/50">
+            <div className="mb-8">
               <h3 className="text-2xl font-black mb-4">{features.items[2].title}</h3>
-              <p className="text-slate-400 leading-relaxed font-medium">
+              <p className="text-slate-600 leading-relaxed font-medium text-sm">
                 {features.items[2].description}
               </p>
             </div>
             <div className="mt-auto">
-               <div className="bg-emerald-600 text-white p-4 rounded-3xl rounded-br-none text-xs font-bold w-[90%] mb-12 shadow-xl shadow-emerald-200">
-                  Congrats!! you have been accepted to the next stage
-               </div>
-               <div className="flex flex-wrap gap-2">
-                  {[1, 2, 3, 4, 5].map(i => (
-                    <div key={i} className="w-14 h-14 rounded-full border-4 border-white shadow-lg overflow-hidden translate-y-[20px] hover:translate-y-0 transition-transform">
-                      <div className="w-full h-full bg-slate-200 flex items-center justify-center">
-                         <span className="material-symbols-outlined text-slate-400">person</span>
-                      </div>
-                    </div>
-                  ))}
-               </div>
+              <div className="bg-emerald-600 text-white p-4 rounded-2xl text-xs font-bold w-full mb-6 shadow-lg hover:shadow-xl transition-all group-hover:bg-emerald-700">
+                Congrats! You've been accepted to the next stage
+              </div>
+              <div className="flex flex-wrap gap-3">
+                {[1, 2, 3, 4, 5].map(i => (
+                  <div key={i} className="w-12 h-12 rounded-full border-3 border-white shadow-md hover:shadow-lg overflow-hidden hover:scale-110 transition-all bg-gradient-to-br from-slate-200 to-slate-300 flex items-center justify-center flex-shrink-0">
+                    <span className="material-symbols-outlined text-slate-500 text-lg">person</span>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>

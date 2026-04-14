@@ -5,8 +5,8 @@ export const navigation = {
     { label: "Home", href: "/" },
     { label: "Use Case", href: "/use-cases" },
     { label: "Pricing", href: "/pricing" },
-    { 
-      label: "Resources", 
+    {
+      label: "Resources",
       href: "#",
       children: [
         { label: "Blogs", href: "/blogs" },
@@ -243,5 +243,5 @@ export const footer = {
       ]
     }
   ],
-  copyright: "© 2024 EaseHire. All rights reserved."
+  copyright: "© 2026 EaseHire. All rights reserved."
 };

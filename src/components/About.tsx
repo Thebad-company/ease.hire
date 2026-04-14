@@ -12,7 +12,7 @@ export const About: React.FC = () => {
           </p>
           <h2 className="text-4xl md:text-5xl lg:text-7xl font-black text-slate-900 tracking-tight leading-[1] mb-12">
             {stats.headline.split('With').map((part, i) => (
-              <span key={i} className={i === 1 ? 'text-slate-300 block' : ''}>
+              <span key={i} className={i === 1 ? 'text-[#b8e831] block font-black' : ''}>
                 {i === 1 ? `With ${part}` : part}
               </span>
             ))}
@@ -20,7 +20,7 @@ export const About: React.FC = () => {
           <p className="text-slate-400 text-lg md:text-xl leading-relaxed mb-12 max-w-xl font-medium">
             {stats.description}
           </p>
-          <button className="bg-[#b8e831] text-white px-10 py-4 rounded-xl text-lg font-bold shadow-lg shadow-lime-300/40 hover:scale-105 transition-all">
+          <button className="bg-emerald-600 text-white px-10 py-4 rounded-xl text-lg font-bold shadow-lg shadow-emerald-600/40 hover:bg-emerald-700 hover:scale-105 transition-all">
             {stats.cta}
           </button>
         </div>

@@ -12,13 +12,13 @@ export const SoftwareShowcase: React.FC = () => {
             </p>
             <h2 className="text-4xl md:text-5xl lg:text-7xl font-black text-slate-900 tracking-tighter leading-[1] mb-12">
               Explore Our <br />
-              <span className="text-slate-400 opacity-40 italic">Recruitment Software</span>
+              <span className="text-[#b8e831] italic font-black">Recruitment Software</span>
             </h2>
             <p className="text-slate-400 text-lg md:text-xl leading-relaxed mb-12 max-w-xl font-medium">
               {showcase.description}
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <button className="bg-[#b8e831] text-white px-12 py-5 rounded-2xl text-xl font-black shadow-2xl shadow-lime-300/40 hover:scale-105 active:scale-95 transition-all">
+              <button className="bg-emerald-600 text-white px-12 py-5 rounded-2xl text-xl font-black shadow-2xl shadow-emerald-600/40 hover:bg-emerald-700 hover:scale-105 active:scale-95 transition-all">
                 {showcase.cta}
               </button>
             </div>
