@@ -2,10 +2,10 @@ import React, { useState, useEffect } from 'react';
 import { heroContent } from '../data/mockData';
 
 const dynamicJobs = [
-  { company: "Microsoft", role: "Senior Product Designer", desc: "You'll own the end-to-end process — from discovery to final delivery.", salary: "$8,000/Month", tags: ["• Full-Time", "• Senior Level"] },
-  { company: "Google", role: "UX Researcher", desc: "Conduct user studies and transform insights into actionable designs.", salary: "$7,500/Month", tags: ["• Remote", "• Mid Level"] },
-  { company: "Apple", role: "Hardware Engineer", desc: "Join the team building the next generation of silicon and architecture.", salary: "$9,500/Month", tags: ["• On-Site", "• Expert"] },
-  { company: "Meta", role: "Frontend Developer", desc: "Build immersive social experiences using React and cutting-edge web tech.", salary: "$8,200/Month", tags: ["• Full-Time", "• Senior"] }
+  { company: "TCS", role: "Senior Product Designer", desc: "You'll own the end-to-end process — from discovery to final delivery.", salary: "₹1,80,000/Month", tags: ["• Full-Time", "• Senior Level"] },
+  { company: "Infosys", role: "UX Researcher", desc: "Conduct user studies and transform insights into actionable designs.", salary: "₹1,25,000/Month", tags: ["• Remote", "• Mid Level"] },
+  { company: "Reliance", role: "Hardware Engineer", desc: "Join the team building the next generation of silicon and architecture.", salary: "₹2,50,000/Month", tags: ["• On-Site", "• Expert"] },
+  { company: "Zomato", role: "Frontend Developer", desc: "Build immersive social experiences using React and cutting-edge web tech.", salary: "₹1,50,000/Month", tags: ["• Full-Time", "• Senior"] }
 ];
 
 export const Hero: React.FC = () => {
@@ -61,7 +61,7 @@ export const Hero: React.FC = () => {
           <div className="flex items-center gap-3 mb-4">
             <img className="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxVO39DUU4mAAX_B402YMXN4Fhdv_m1y8i_R06CRh2xYsXn4pW9P5IfL7DlDohtRLRdAOkxy1w9mB_NaKexLScL_tQl2iHAUoGQ_97Otru5Ciymf4tiag00Jr61Tn8t13JUhjmst4WmH6rkFYwnxlfJBDbIqdb-72WJVb0Nvivs5wDaf2NXr03GvPZyk9v8Xf1x_N5acJ7L9ANcviobgjJ6av4bslhrexoCyVwXHaMEELZbQyUQnwo_FgzXXZpWSDOvfIyIGW5tWtA" alt="Maria" />
             <div className="text-left">
-              <h4 className="font-bold text-slate-800 text-sm">Maria Angelica M</h4>
+              <h4 className="font-bold text-slate-800 text-sm">Ananya Singh</h4>
               <p className="text-[10px] text-slate-400 font-medium">Product Designer</p>
             </div>
             <div className="ml-auto text-slate-200">
@@ -83,7 +83,7 @@ export const Hero: React.FC = () => {
           <div className="flex items-center gap-3 mb-4">
             <img className="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF-6BKeMjU6b1kgyxMGsZmgnFyak8C6IzEr2V_KLtl7qDl_gUR7LCse710BEQ10sGex6cpNpx1IRh6xFBVyNkMXqaG_YD73ZL3-dprtU1TC3bXETs-wdKfAReasS_J5MWE_BQ--uhvLQi5yK9-vficGOjgbLNRNs09at2CGmTt6KSFSRDBduA8tG6pNzB4o2XU1_ZJwljhhQQ6Na4e2zX-ZFDkchSmIB8ozwPkYLZs1D8gEa80-W28yS_fp3NeanO1kW7g-by6BieH" alt="Marcus" />
             <div className="text-left">
-              <h4 className="font-bold text-slate-800 text-sm">Marcus Alexandro</h4>
+              <h4 className="font-bold text-slate-800 text-sm">Vikram Malhotra</h4>
               <p className="text-[10px] text-slate-400 font-medium">Product Manager</p>
             </div>
             <div className="ml-auto text-slate-200">
@@ -120,7 +120,7 @@ export const Hero: React.FC = () => {
         <div className="hidden xl:flex absolute bottom-[-15%] right-[0%] bg-[#005236] text-white p-4 rounded-3xl items-center gap-4 shadow-2xl z-10 transition-all hover:scale-105">
           <img className="w-10 h-10 rounded-full border-2 border-white/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvMqyIaPE6E5J61lKtYyzjCQSCUt34J0Gz3hb4jTo8gZD-gWwofVmydHWEsdGHDX72MruWE3cQ8m4cIO7s4OEhgUu4kVrQDzYrIHqZwgx12wEzcI2N6GYP0_uEEgq5E9Q-PPbPNOy3fzLKueiTbuNSb1apzQe1NlCld7fQEg1ywT8kdAVFSZ0zRsGjeE8kuO0YFeipIGyFknOz4PggvH5MCWvolniZ9l7trdeiLiSgULolJQB8S_qWC8XE0qgoxHvtRmNSZ9gfDSI5" alt="Robert" />
           <div className="text-left py-1 pr-6">
-            <p className="font-bold text-sm">Robert Williamson</p>
+            <p className="font-bold text-sm">Rajesh Khanna</p>
             <p className="text-[10px] text-emerald-300">Head of HRD</p>
           </div>
           <div className="absolute top-[-10px] left-[-10px] text-[#005236] font-black drop-shadow-lg">

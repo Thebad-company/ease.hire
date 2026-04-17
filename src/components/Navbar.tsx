@@ -84,9 +84,9 @@ export const Navbar: React.FC = () => {
             Start
           </button>
           
-          <button className="hidden sm:block border-2 border-[#b8e831] text-[#b8e831] px-6 py-2 rounded-xl font-bold text-base hover:bg-lime-50 transition-all">
+          <Link to="/login" className="hidden sm:block border-2 border-[#b8e831] text-[#b8e831] px-6 py-2 rounded-xl font-bold text-base hover:bg-lime-50 transition-all">
             {navigation.actions.signIn}
-          </button>
+          </Link>
 
           {/* Hamburger Menu Toggle */}
           <button 
@@ -135,9 +135,9 @@ export const Navbar: React.FC = () => {
             </div>
           ))}
           <div className="grid grid-cols-2 gap-4 mt-2">
-            <button className="sm:hidden border-2 border-[#b8e831] text-[#b8e831] px-6 py-3 rounded-xl font-bold text-base">
+            <Link to="/login" onClick={() => setIsOpen(false)} className="sm:hidden border-2 border-[#b8e831] text-[#b8e831] px-6 py-3 rounded-xl font-bold text-base text-center">
               {navigation.actions.signIn}
-            </button>
+            </Link>
             <button className="sm:hidden bg-[#b8e831] text-white px-6 py-3 rounded-xl font-bold text-base shadow-lg shadow-lime-300/40">
               Join Now
             </button>

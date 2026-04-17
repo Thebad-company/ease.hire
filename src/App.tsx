@@ -7,6 +7,7 @@ import UseCases from './pages/UseCases';
 import Resources from './pages/Resources';
 import Blogs from './pages/Blogs';
 import Support from './pages/Support';
+import Login from './pages/Login';
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         <Route path="/resources" element={<Resources />} />
         <Route path="/blogs" element={<Blogs />} />
         <Route path="/support" element={<Support />} />
+        <Route path="/login" element={<Login />} />
       </Routes>
       <Footer />
     </div>

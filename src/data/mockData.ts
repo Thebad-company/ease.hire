@@ -35,14 +35,14 @@ export const heroContent = {
   floatingElements: [
     {
       type: "profile-card",
-      name: "Maria Angelica M",
+      name: "Ananya Singh",
       role: "Product Designer",
       image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAxVO39DUU4mAAX_B402YMXN4Fhdv_m1y8i_R06CRh2xYsXn4pW9P5IfL7DlDohtRLRdAOkxy1w9mB_NaKexLScL_tQl2iHAUoGQ_97Otru5Ciymf4tiag00Jr61Tn8t13JUhjmst4WmH6rkFYwnxlfJBDbIqdb-72WJVb0Nvivs5wDaf2NXr03GvPZyk9v8Xf1x_N5acJ7L9ANcviobgjJ6av4bslhrexoCyVwXHaMEELZbQyUQnwo_FgzXXZpWSDOvfIyIGW5tWtA",
       availableFrom: "May 12, 2025"
     },
     {
       type: "match-card",
-      name: "Marcus Alexandro",
+      name: "Vikram Malhotra",
       role: "Product Manager",
       image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBF-6BKeMjU6b1kgyxMGsZmgnFyak8C6IzEr2V_KLtl7qDl_gUR7LCse710BEQ10sGex6cpNpx1IRh6xFBVyNkMXqaG_YD73ZL3-dprtU1TC3bXETs-wdKfAReasS_J5MWE_BQ--uhvLQi5yK9-vficGOjgbLNRNs09at2CGmTt6KSFSRDBduA8tG6pNzB4o2XU1_ZJwljhhQQ6Na4e2zX-ZFDkchSmIB8ozwPkYLZs1D8gEa80-W28yS_fp3NeanO1kW7g-by6BieH",
       matchScore: "98%"
@@ -51,12 +51,14 @@ export const heroContent = {
 };
 
 export const partners = [
-  { name: "RDK", icon: "https://lh3.googleusercontent.com/aida-public/AB6AXuAxVO39DUU4mAAX_B402YMXN4Fhdv_m1y8i_R06CRh2xYsXn4pW9P5IfL7DlDohtRLRdAOkxy1w9mB_NaKexLScL_tQl2iHAUoGQ_97Otru5Ciymf4tiag00Jr61Tn8t13JUhjmst4WmH6rkFYwnxlfJBDbIqdb-72WJVb0Nvivs5wDaf2NXr03GvPZyk9v8Xf1x_N5acJ7L9ANcviobgjJ6av4bslhrexoCyVwXHaMEELZbQyUQnwo_FgzXXZpWSDOvfIyIGW5tWtA" },
-  { name: "Miro", icon: "https://lh3.googleusercontent.com/aida-public/AB6AXuAxVO39DUU4mAAX_B402YMXN4Fhdv_m1y8i_R06CRh2xYsXn4pW9P5IfL7DlDohtRLRdAOkxy1w9mB_NaKexLScL_tQl2iHAUoGQ_97Otru5Ciymf4tiag00Jr61Tn8t13JUhjmst4WmH6rkFYwnxlfJBDbIqdb-72WJVb0Nvivs5wDaf2NXr03GvPZyk9v8Xf1x_N5acJ7L9ANcviobgjJ6av4bslhrexoCyVwXHaMEELZbQyUQnwo_FgzXXZpWSDOvfIyIGW5tWtA" },
-  { name: "Stripe", icon: "https://lh3.googleusercontent.com/aida-public/AB6AXuAxVO39DUU4mAAX_B402YMXN4Fhdv_m1y8i_R06CRh2xYsXn4pW9P5IfL7DlDohtRLRdAOkxy1w9mB_NaKexLScL_tQl2iHAUoGQ_97Otru5Ciymf4tiag00Jr61Tn8t13JUhjmst4WmH6rkFYwnxlfJBDbIqdb-72WJVb0Nvivs5wDaf2NXr03GvPZyk9v8Xf1x_N5acJ7L9ANcviobgjJ6av4bslhrexoCyVwXHaMEELZbQyUQnwo_FgzXXZpWSDOvfIyIGW5tWtA" },
-  { name: "Google", icon: "https://lh3.googleusercontent.com/aida-public/AB6AXuAxVO39DUU4mAAX_B402YMXN4Fhdv_m1y8i_R06CRh2xYsXn4pW9P5IfL7DlDohtRLRdAOkxy1w9mB_NaKexLScL_tQl2iHAUoGQ_97Otru5Ciymf4tiag00Jr61Tn8t13JUhjmst4WmH6rkFYwnxlfJBDbIqdb-72WJVb0Nvivs5wDaf2NXr03GvPZyk9v8Xf1x_N5acJ7L9ANcviobgjJ6av4bslhrexoCyVwXHaMEELZbQyUQnwo_FgzXXZpWSDOvfIyIGW5tWtA" },
-  { name: "Adobe", icon: "https://lh3.googleusercontent.com/aida-public/AB6AXuAxVO39DUU4mAAX_B402YMXN4Fhdv_m1y8i_R06CRh2xYsXn4pW9P5IfL7DlDohtRLRdAOkxy1w9mB_NaKexLScL_tQl2iHAUoGQ_97Otru5Ciymf4tiag00Jr61Tn8t13JUhjmst4WmH6rkFYwnxlfJBDbIqdb-72WJVb0Nvivs5wDaf2NXr03GvPZyk9v8Xf1x_N5acJ7L9ANcviobgjJ6av4bslhrexoCyVwXHaMEELZbQyUQnwo_FgzXXZpWSDOvfIyIGW5tWtA" },
-  { name: "Spotify", icon: "https://lh3.googleusercontent.com/aida-public/AB6AXuAxVO39DUU4mAAX_B402YMXN4Fhdv_m1y8i_R06CRh2xYsXn4pW9P5IfL7DlDohtRLRdAOkxy1w9mB_NaKexLScL_tQl2iHAUoGQ_97Otru5Ciymf4tiag00Jr61Tn8t13JUhjmst4WmH6rkFYwnxlfJBDbIqdb-72WJVb0Nvivs5wDaf2NXr03GvPZyk9v8Xf1x_N5acJ7L9ANcviobgjJ6av4bslhrexoCyVwXHaMEELZbQyUQnwo_FgzXXZpWSDOvfIyIGW5tWtA" }
+  { name: "Google", icon: "/clients/google.png" },
+  { name: "Microsoft", icon: "/clients/microsoft.png" },
+  { name: "Amazon", icon: "/clients/amazon.png" },
+  { name: "Meta", icon: "/clients/meta.png" },
+  { name: "Netflix", icon: "/clients/netflix.png" },
+  { name: "Walmart", icon: "/clients/walmart.png" },
+  { name: "Deloitte", icon: "/clients/delloite.png" },
+  { name: "Intel", icon: "/clients/intel.png" }
 ];
 
 export const stats = {
@@ -65,8 +67,8 @@ export const stats = {
   description: "From sourcing to onboarding, our platform streamlines every step. Hire confidently with tools built to reduce bias and boost efficiency.",
   cta: "About Us",
   items: [
-    { value: "50k+", label: "Placements", description: "Successful candidate placements across thousands of industries and regions worldwide." },
-    { value: "3000+", label: "Businesses", description: "Forward-thinking companies building better teams through our 100% cloud-based recruitment platform." }
+    { value: "50k+", label: "Placements", description: "Successful candidate placements across thousands of industries and regions in India." },
+    { value: "3000+", label: "Businesses", description: "Forward-thinking Indian companies building better teams through our 100% cloud-based recruitment platform." }
   ]
 };
 
@@ -81,8 +83,8 @@ export const features = {
       preview: {
         company: "EaseHire",
         position: "Strategy Manager",
-        salary: "$12,000/Month",
-        location: "Singapore",
+        salary: "₹1,20,000/Month",
+        location: "New Delhi",
         tags: ["• Full-Time", "• High Reach"]
       }
     },
@@ -91,7 +93,7 @@ export const features = {
       description: "Consolidate applicants from all sources into a unified system for simplified tracking.",
       variant: "light-emerald",
       preview: {
-        name: "Alex Johnson",
+        name: "Arjun Patel",
         role: "5+ Exp | UX Lead",
         files: "12 File",
         match: "94%"
@@ -114,7 +116,7 @@ export const showcase = {
   headline: "Explore Our Recruitment Software",
   description: "EaseHire is a cutting-edge recruitment software that simplifies and streamlines the hiring process for businesses of all sizes. Simplify, Streamline, and Supercharge Your Recruitment Process Today!",
   cta: "Start Free Trial",
-  image: "/dashboard_preview.png"
+  image: "/easehire-dashboard.webp"
 };
 
 export const efficiency = {
@@ -140,7 +142,7 @@ export const pricing = {
   items: [
     {
       name: "Starter Plan",
-      price: "$250 USD",
+      price: "₹19,999",
       period: "/Month",
       description: "For small teams and growing startups looking for essential recruitment services.",
       cta: "Try Log Now",
@@ -154,7 +156,7 @@ export const pricing = {
     },
     {
       name: "Enterprise Plan",
-      price: "$1,000 USD",
+      price: "₹79,999",
       period: "/Month",
       description: "A comprehensive solution for large scale hiring and advanced recruitment automation.",
       cta: "Get Started",
@@ -180,15 +182,15 @@ export const integrations = {
   subheadline: "Effortlessly integrate with your favorite platforms with an all-in-one unified hiring experience.",
   cta: "Get Started Now",
   apps: [
-    { name: "LinkedIn", icon: "https://www.google.com/s2/favicons?domain=linkedin.com&sz=128", delay: "-2s" },
-    { name: "Indeed", icon: "https://www.google.com/s2/favicons?domain=indeed.com&sz=128", delay: "-5s" },
-    { name: "Glassdoor", icon: "https://www.google.com/s2/favicons?domain=glassdoor.com&sz=128", delay: "-8s" },
-    { name: "ZipRecruiter", icon: "https://www.google.com/s2/favicons?domain=ziprecruiter.com&sz=128", delay: "-11s" },
-    { name: "foundit", icon: "https://www.google.com/s2/favicons?domain=foundit.in&sz=128", delay: "-14s" },
-    { name: "Cutshort", icon: "https://www.google.com/s2/favicons?domain=cutshort.io&sz=128", delay: "-17s" },
-    { name: "Google Jobs", icon: "https://www.google.com/s2/favicons?domain=google.com&sz=128", delay: "-20s" },
-    { name: "Adzuna", icon: "https://www.google.com/s2/favicons?domain=adzuna.com&sz=128", delay: "-23s" },
-    { name: "Careerjet", icon: "https://www.google.com/s2/favicons?domain=careerjet.com&sz=128", delay: "-26s" }
+    { name: "LinkedIn", icon: "/logos/linkedin.webp", delay: "-2s" },
+    { name: "Indeed", icon: "/logos/indeed.webp", delay: "-5s" },
+    { name: "Glassdoor", icon: "/logos/glassdoor.webp", delay: "-8s" },
+    { name: "ZipRecruiter", icon: "/logos/ziprecruiter.svg", delay: "-11s" },
+    { name: "foundit", icon: "/logos/foundit.webp", delay: "-14s" },
+    { name: "Cutshort", icon: "/logos/cutshort.webp", delay: "-17s" },
+    { name: "Google Jobs", icon: "/logos/googlejobs.webp", delay: "-20s" },
+    { name: "Adzuna", icon: "/logos/adzuna.svg", delay: "-23s" },
+    { name: "Careerjet", icon: "/logos/carrerjet.webp", delay: "-26s" }
   ]
 };
 

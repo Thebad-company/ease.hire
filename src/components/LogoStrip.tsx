@@ -1,17 +1,7 @@
-import React from 'react';
+import { partners } from '../data/mockData';
 
 export const LogoStrip: React.FC = () => {
-  const clients = [
-    { name: 'Unilever' },
-    { name: 'Schneider Electric' },
-    { name: 'Walmart' },
-    { name: 'Deloitte.' },
-    { name: 'Intel' },
-    { name: 'BP' },
-    { name: 'ADP' },
-    { name: 'Standard Chartered' },
-    { name: 'BlueCross' }
-  ];
+  const clients = partners;
 
   return (
     <section className="py-32 px-6 bg-white overflow-hidden">
@@ -25,11 +15,11 @@ export const LogoStrip: React.FC = () => {
         </div>
 
         {/* Clients Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-16">
           {clients.map((client, index) => (
             <div
               key={client.name}
-              className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-50 to-slate-100 p-8 border border-slate-200 hover:border-slate-300 transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
+              className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-50 to-slate-100 p-12 border border-slate-200 hover:border-slate-300 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 flex items-center justify-center"
               style={{
                 animationDelay: `${index * 50}ms`
               }}
@@ -41,23 +31,12 @@ export const LogoStrip: React.FC = () => {
               <div className="absolute top-0 left-0 h-1 w-0 bg-gradient-to-r from-emerald-500 to-teal-500 group-hover:w-full transition-all duration-500"></div>
 
               {/* Content */}
-              <div className="relative z-10 flex flex-col items-start justify-between h-full">
-                <div className="flex items-center justify-center w-12 h-12 rounded-lg bg-gradient-to-br from-emerald-100 to-teal-100 group-hover:from-emerald-200 group-hover:to-teal-200 transition-all duration-300 mb-4">
-                  <span className="text-emerald-700 font-bold text-lg">
-                    {client.name.charAt(0)}
-                  </span>
-                </div>
-                
-                <div className="flex-1"></div>
-                
-                <div>
-                  <h3 className="text-lg font-bold text-slate-900 group-hover:text-emerald-700 transition-colors duration-300">
-                    {client.name}
-                  </h3>
-                  <p className="text-sm text-slate-500 group-hover:text-slate-600 transition-colors duration-300 mt-2">
-                    Industry leader
-                  </p>
-                </div>
+              <div className="relative z-10 w-full h-16 flex items-center justify-center">
+                <img 
+                  src={client.icon} 
+                  alt={client.name} 
+                  className="max-w-full max-h-full object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
+                />
               </div>
 
               {/* Decorative Element */}
